@@ -7,7 +7,7 @@
 https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
 https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u
 https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u
-https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u
+# 2026-11-30 死链注释(直连 000 四次,内容与 Guovin 默认源重复): https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u
 https://iptv-org.github.io/iptv/countries/cn.m3u
 https://raw.githubusercontent.com/bestK/iptv/main/iptv.m3u
 https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u
@@ -17,6 +17,9 @@ https://raw.githubusercontent.com/admin11044/iptv-1080p-4k/main/output/index.m3u
 https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
 https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt
 https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all.m3u8
+https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u
+https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8
+https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
 
 
 
